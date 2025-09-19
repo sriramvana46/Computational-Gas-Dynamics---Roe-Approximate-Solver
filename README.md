@@ -1,1 +1,2 @@
-# Computational-Gas-Dynamics---Roe-Approximate-Solver
+
+This code implements the Roe approximate Riemann solver for the one-dimensional Euler equations applied to the Sod shock tube problem. The Roe solver computes numerical fluxes by linearizing the Jacobian and solving the Riemann problem approximately at cell interfaces, capturing discontinuities like shock waves and contact discontinuities accurately. The implementation includes an option for entropy fix to avoid nonphysical solutions. The solver uses a CFL condition to ensure stability and advances the solution over time.
